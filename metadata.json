@@ -1,0 +1,6 @@
+{
+  "name": "Alora - Quests & Rewards",
+  "description": "Earn points through daily quests, check-ins, quizzes, and games, then withdraw via UPI or redeem gift vouchers with Alora.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
